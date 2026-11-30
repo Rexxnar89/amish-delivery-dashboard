@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-11-29T18:27:18.021Z",
+ "generatedAt": "2026-11-30T23:03:55.787Z",
  "location": "Wooster,Ohio,United States",
  "zip": "44676",
  "run": {
-  "monday": false,
-  "productsChecked": 8,
-  "searchesUsedThisRun": 8,
-  "monthUsageAfter": 94,
+  "monday": true,
+  "productsChecked": 33,
+  "searchesUsedThisRun": 33,
+  "monthUsageAfter": 125,
   "monthBudget": 230,
   "dailyList": [
    "All-Purpose Flour 25 lb",
@@ -54,7 +54,8 @@
    "source": "Target",
    "score": 0.88,
    "via": "google_shopping",
-   "checkedAt": "2026-11-23T21:52:05.861Z"
+   "checkedAt": "2026-11-23T21:52:05.861Z",
+   "stale": true
   },
   "Paper Towels 12 rolls|Target": {
    "item": "Paper Towels 12 rolls",
@@ -98,14 +99,14 @@
   "Garden Hoe|Walmart": {
    "item": "Garden Hoe",
    "store": "Walmart",
-   "price": 24.85,
+   "price": 35.2,
    "inStock": null,
    "link": "https://www.google.com/search?ibp=oshop&q=Ames garden hoe&prds=catalogid:5622726638990359726,productid:8799325123688033396,headlineOfferDocid:14479805565396082740,imageDocid:8746407647355781946,gpcid:10848392212824707557,mid:576462666250028942,pvt:hg&hl=en&gl=us&udm=28",
    "matchedTitle": "Ames 2432300 Fiberglass Garden Hoe",
    "source": "Walmart",
    "score": 1,
    "via": "google_shopping",
-   "checkedAt": "2026-11-23T21:52:05.861Z"
+   "checkedAt": "2026-11-30T23:03:55.787Z"
   },
   "Garden Hoe|Lehman's": {
    "item": "Garden Hoe",
@@ -130,7 +131,7 @@
    "source": "Target",
    "score": 1,
    "via": "google_shopping",
-   "checkedAt": "2026-11-23T21:52:05.861Z"
+   "checkedAt": "2026-11-30T23:03:55.787Z"
   },
   "Crayons 64-pack|Walmart": {
    "item": "Crayons 64-pack",
@@ -155,19 +156,19 @@
    "source": "Target",
    "score": 0.75,
    "via": "google_shopping",
-   "checkedAt": "2026-11-23T21:52:05.861Z"
+   "checkedAt": "2026-11-30T23:03:55.787Z"
   },
   "Cast Iron Skillet 12 in|Walmart": {
    "item": "Cast Iron Skillet 12 in",
    "store": "Walmart",
-   "price": 29.63,
+   "price": 28.99,
    "inStock": null,
-   "link": "https://www.google.com/search?ibp=oshop&q=Lodge 12 inch Cast Iron Skillet&prds=catalogid:14751360388737997208,productid:2488869116467108669,headlineOfferDocid:11598032254503390441,imageDocid:7482776333559107560,rds:PC_13540169646036486481|PROD_PC_13540169646036486481,gpcid:13540169646036486481,mid:576462900624820960,pvt:hg&hl=en&gl=us&udm=28",
-   "matchedTitle": "Lodge 12 inch Seasoned Cast Iron Dual Handle Pan",
+   "link": "https://www.google.com/search?ibp=oshop&q=Lodge 12 inch Cast Iron Skillet&prds=catalogid:9906537241857233129,productid:13667970393682562562,headlineOfferDocid:4763316854115338153,imageDocid:14715811346031900268,gpcid:249590792466982211,mid:576462567987238622,pvt:hg&hl=en&gl=us&udm=28",
+   "matchedTitle": "Lodge 12 inch Pennsylvania Road Trip Seasoned Cast Iron Skillet",
    "source": "Walmart",
-   "score": 0.83,
+   "score": 1,
    "via": "google_shopping",
-   "checkedAt": "2026-11-23T21:52:05.861Z"
+   "checkedAt": "2026-11-30T23:03:55.787Z"
   },
   "Children's Rubber Boots|Walmart": {
    "item": "Children's Rubber Boots",
@@ -179,7 +180,8 @@
    "source": "Walmart",
    "score": 0.75,
    "via": "google_shopping",
-   "checkedAt": "2026-11-23T21:52:05.861Z"
+   "checkedAt": "2026-11-23T21:52:05.861Z",
+   "stale": true
   },
   "Children's Rubber Boots|Target": {
    "item": "Children's Rubber Boots",
@@ -191,7 +193,8 @@
    "source": "Target",
    "score": 0.75,
    "via": "google_shopping",
-   "checkedAt": "2026-11-23T21:52:05.861Z"
+   "checkedAt": "2026-11-23T21:52:05.861Z",
+   "stale": true
   },
   "Adhesive Bandages 100-count|Walmart": {
    "item": "Adhesive Bandages 100-count",
@@ -203,7 +206,8 @@
    "source": "Walmart",
    "score": 0.88,
    "via": "google_shopping",
-   "checkedAt": "2026-11-23T21:52:05.861Z"
+   "checkedAt": "2026-11-23T21:52:05.861Z",
+   "stale": true
   },
   "Garden Seed Variety Pack|Walmart": {
    "item": "Garden Seed Variety Pack",
@@ -215,7 +219,7 @@
    "source": "Walmart",
    "score": 0.67,
    "via": "google_shopping",
-   "checkedAt": "2026-11-23T21:52:05.861Z"
+   "checkedAt": "2026-11-30T23:03:55.787Z"
   },
   "Garden Hoe|Target": {
    "item": "Garden Hoe",
@@ -227,7 +231,7 @@
    "source": "Target",
    "score": 0.67,
    "via": "google_shopping",
-   "checkedAt": "2026-11-23T21:52:05.861Z",
+   "checkedAt": "2026-11-30T23:03:55.787Z",
    "extraStore": true
   },
   "Adhesive Bandages 100-count|Target": {
@@ -253,7 +257,8 @@
    "source": "Walmart",
    "score": 1,
    "via": "google_shopping",
-   "checkedAt": "2026-11-23T21:52:05.861Z"
+   "checkedAt": "2026-11-23T21:52:05.861Z",
+   "stale": true
   }
  }
 }
