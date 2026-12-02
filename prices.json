@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-11-30T23:03:55.787Z",
+ "generatedAt": "2026-12-02T07:29:53.622Z",
  "location": "Wooster,Ohio,United States",
  "zip": "44676",
  "run": {
-  "monday": true,
-  "productsChecked": 33,
-  "searchesUsedThisRun": 33,
-  "monthUsageAfter": 125,
+  "monday": false,
+  "productsChecked": 0,
+  "searchesUsedThisRun": 0,
+  "monthUsageAfter": 130,
   "monthBudget": 230,
   "dailyList": [
    "All-Purpose Flour 25 lb",
@@ -18,16 +18,7 @@
    "Lamp Oil 1 gal",
    "Dish Soap 90 oz"
   ],
-  "dailyCheckedToday": [
-   "All-Purpose Flour 25 lb",
-   "Granulated Sugar 25 lb",
-   "Rolled Oats 10 lb",
-   "Chicken Layer Feed 50 lb",
-   "Laundry Detergent 200 loads",
-   "Toilet Paper 30 rolls",
-   "Lamp Oil 1 gal",
-   "Dish Soap 90 oz"
-  ]
+  "dailyCheckedToday": []
  },
  "flaggedByOwner": [],
  "items": {
