@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-06T18:27:38.721Z",
+ "generatedAt": "2026-12-07T23:30:27.214Z",
  "location": "Wooster,Ohio,United States",
  "zip": "44676",
  "run": {
-  "monday": false,
-  "productsChecked": 0,
-  "searchesUsedThisRun": 0,
-  "monthUsageAfter": 130,
+  "monday": true,
+  "productsChecked": 25,
+  "searchesUsedThisRun": 25,
+  "monthUsageAfter": 153,
   "monthBudget": 230,
   "dailyList": [
    "All-Purpose Flour 25 lb",
@@ -38,15 +38,14 @@
   "Canning Jars Quart 12-pack|Target": {
    "item": "Canning Jars Quart 12-pack",
    "store": "Target",
-   "price": 81.99,
+   "price": 76.99,
    "inStock": null,
-   "link": "https://www.google.com/search?ibp=oshop&q=Ball Regular Mouth Quart Mason Jars 12 count&prds=catalogid:15860087293346844870,productid:5437743362375128840,headlineOfferDocid:2130062861510625908,imageDocid:5959115438144210471,rds:PC_10679114394278860435|PROD_PC_10679114394278860435,gpcid:10679114394278860435,mid:576462550872920352,pvt:hg&hl=en&gl=us&udm=28",
-   "matchedTitle": "Ball Glass Mason Jars Regular Mouth 12 Pint Size + 12 Quart",
+   "link": "https://www.google.com/search?ibp=oshop&q=Ball Regular Mouth Quart Mason Jars 12 count&prds=catalogid:18095675948279523651,productid:3466935468188754442,headlineOfferDocid:16595126700886481926,imageDocid:13067601899544765894,rds:PC_5430136985934988422|PROD_PC_5430136985934988422,gpcid:5980343121053385082,mid:576462862864724092,pvt:hg&hl=en&gl=us&udm=28",
+   "matchedTitle": "Ball Glass Mason Jars 12 Regular Mouth + 12 Wide Mouth",
    "source": "Target",
-   "score": 0.88,
+   "score": 0.75,
    "via": "google_shopping",
-   "checkedAt": "2026-11-23T21:52:05.861Z",
-   "stale": true
+   "checkedAt": "2026-12-07T23:30:27.214Z"
   },
   "Paper Towels 12 rolls|Target": {
    "item": "Paper Towels 12 rolls",
@@ -97,7 +96,8 @@
    "source": "Walmart",
    "score": 1,
    "via": "google_shopping",
-   "checkedAt": "2026-11-30T23:03:55.787Z"
+   "checkedAt": "2026-11-30T23:03:55.787Z",
+   "stale": true
   },
   "Garden Hoe|Lehman's": {
    "item": "Garden Hoe",
@@ -122,7 +122,8 @@
    "source": "Target",
    "score": 1,
    "via": "google_shopping",
-   "checkedAt": "2026-11-30T23:03:55.787Z"
+   "checkedAt": "2026-11-30T23:03:55.787Z",
+   "stale": true
   },
   "Crayons 64-pack|Walmart": {
    "item": "Crayons 64-pack",
@@ -147,45 +148,43 @@
    "source": "Target",
    "score": 0.75,
    "via": "google_shopping",
-   "checkedAt": "2026-11-30T23:03:55.787Z"
+   "checkedAt": "2026-12-07T23:30:27.214Z"
   },
   "Cast Iron Skillet 12 in|Walmart": {
    "item": "Cast Iron Skillet 12 in",
    "store": "Walmart",
    "price": 28.99,
    "inStock": null,
-   "link": "https://www.google.com/search?ibp=oshop&q=Lodge 12 inch Cast Iron Skillet&prds=catalogid:9906537241857233129,productid:13667970393682562562,headlineOfferDocid:4763316854115338153,imageDocid:14715811346031900268,gpcid:249590792466982211,mid:576462567987238622,pvt:hg&hl=en&gl=us&udm=28",
-   "matchedTitle": "Lodge 12 inch Pennsylvania Road Trip Seasoned Cast Iron Skillet",
+   "link": "https://www.google.com/search?ibp=oshop&q=Lodge 12 inch Cast Iron Skillet&prds=catalogid:6258842556400715205,productid:7127124492155060220,headlineOfferDocid:17362076680699856613,imageDocid:7042258510097848952,rds:PC_9223148316986053814|PROD_PC_9223148316986053814,gpcid:9223148316986053814,mid:576462916607599880,pvt:hg&hl=en&gl=us&udm=28",
+   "matchedTitle": "Lodge 12 Inch Road Trip Seasoned Cast Iron Skillet",
    "source": "Walmart",
    "score": 1,
    "via": "google_shopping",
-   "checkedAt": "2026-11-30T23:03:55.787Z"
+   "checkedAt": "2026-12-07T23:30:27.214Z"
   },
   "Children's Rubber Boots|Walmart": {
    "item": "Children's Rubber Boots",
    "store": "Walmart",
-   "price": 13.75,
+   "price": 22.98,
    "inStock": null,
-   "link": "https://www.google.com/search?ibp=oshop&q=kids rubber rain boots&prds=catalogid:7359598960241961085,productid:2462801829020792355,headlineOfferDocid:13959051033986413257,imageDocid:4331530692768253814,rds:PC_16529052400793174430|PROD_PC_16529052400793174430,gpcid:16529052400793174430,mid:576462893509798134,pvt:a&hl=en&gl=us&udm=28",
-   "matchedTitle": "Ozark Trail Toddler and Little Kids' Pull On Rain Boots",
+   "link": "https://www.google.com/search?ibp=oshop&q=kids rubber rain boots&prds=catalogid:12347208751805871135,productid:15840609466652117010,headlineOfferDocid:14117343597838527689,imageDocid:8020895149077069422,rds:PC_444248755777224241|PROD_PC_444248755777224241,gpcid:444248755777224241,mid:576462460915308957,pvt:a&hl=en&gl=us&udm=28",
+   "matchedTitle": "Girl's Wonder Nation Kids' Shoes Wonder Nation Rain Boots",
    "source": "Walmart",
    "score": 0.75,
    "via": "google_shopping",
-   "checkedAt": "2026-11-23T21:52:05.861Z",
-   "stale": true
+   "checkedAt": "2026-12-07T23:30:27.214Z"
   },
   "Children's Rubber Boots|Target": {
    "item": "Children's Rubber Boots",
    "store": "Target",
-   "price": 15,
+   "price": 25,
    "inStock": null,
-   "link": "https://www.google.com/search?ibp=oshop&q=kids rubber rain boots&prds=catalogid:14834312831660329827,productid:16942347008086064781,headlineOfferDocid:1617049824157789110,imageDocid:10950418749263717122,rds:PC_17275299405603405835|PROD_PC_17275299405603405835,gpcid:17275299405603405835,mid:576462556061208948,pvt:a&hl=en&gl=us&udm=28",
-   "matchedTitle": "Kids' Cat & Jack Cece Glitter Rain Boots",
+   "link": "https://www.google.com/search?ibp=oshop&q=kids rubber rain boots&prds=catalogid:2225036257561591988,productid:8709104935526377536,headlineOfferDocid:18191854360462407065,imageDocid:1393766054438835926,rds:PC_11647658025737713584|PROD_PC_11647658025737713584,gpcid:11647658025737713584,mid:576462892677316491,pvt:a&hl=en&gl=us&udm=28",
+   "matchedTitle": "Kids' Cat & Jack Andy Rain Boots",
    "source": "Target",
    "score": 0.75,
    "via": "google_shopping",
-   "checkedAt": "2026-11-23T21:52:05.861Z",
-   "stale": true
+   "checkedAt": "2026-12-07T23:30:27.214Z"
   },
   "Adhesive Bandages 100-count|Walmart": {
    "item": "Adhesive Bandages 100-count",
@@ -210,7 +209,7 @@
    "source": "Walmart",
    "score": 0.67,
    "via": "google_shopping",
-   "checkedAt": "2026-11-30T23:03:55.787Z"
+   "checkedAt": "2026-12-07T23:30:27.214Z"
   },
   "Garden Hoe|Target": {
    "item": "Garden Hoe",
@@ -250,6 +249,18 @@
    "via": "google_shopping",
    "checkedAt": "2026-11-23T21:52:05.861Z",
    "stale": true
+  },
+  "Composition Notebooks 6-pack|Amazon": {
+   "item": "Composition Notebooks 6-pack",
+   "store": "Amazon",
+   "price": 503.23,
+   "inStock": null,
+   "link": "https://www.google.com/search?ibp=oshop&q=composition notebooks college ruled 6 pack&prds=productid:13053870549396868420,headlineOfferDocid:13053870549396868420,imageDocid:17231209586799678748,pvt:hg&hl=en&gl=us&udm=28",
+   "matchedTitle": "Five Star Composition Notebooks, 6 Pack, College Ruled Paper, 9-3/4\" x 7-1/2\", 100 Sheets, Assorted Colors (72944)",
+   "source": "Amazon",
+   "score": 1,
+   "via": "google_shopping",
+   "checkedAt": "2026-12-07T23:30:27.214Z"
   }
  }
 }
