@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-14T01:31:14.068Z",
+ "generatedAt": "2026-12-15T07:15:36.055Z",
  "location": "Wooster,Ohio,United States",
  "zip": "44676",
  "run": {
   "monday": false,
-  "productsChecked": 0,
-  "searchesUsedThisRun": 0,
+  "productsChecked": 1,
+  "searchesUsedThisRun": 1,
   "monthUsageAfter": 155,
   "monthBudget": 230,
   "dailyList": [
@@ -18,7 +18,9 @@
    "Lamp Oil 1 gal",
    "Dish Soap 90 oz"
   ],
-  "dailyCheckedToday": []
+  "dailyCheckedToday": [
+   "All-Purpose Flour 25 lb"
+  ]
  },
  "flaggedByOwner": [],
  "items": {

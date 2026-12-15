@@ -1,7 +1,20 @@
 {
- "generatedAt": "2026-12-14T01:31:14.068Z",
+ "generatedAt": "2026-12-15T07:15:36.055Z",
  "jumps": [],
  "outOfStock": [],
- "missing": [],
+ "missing": [
+  {
+   "item": "All-Purpose Flour 25 lb",
+   "store": "Walmart"
+  },
+  {
+   "item": "All-Purpose Flour 25 lb",
+   "store": "Sam's Club"
+  },
+  {
+   "item": "All-Purpose Flour 25 lb",
+   "store": "Amazon"
+  }
+ ],
  "errors": []
 }
