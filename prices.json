@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-20T15:30:26.145Z",
+ "generatedAt": "2026-12-21T19:38:33.036Z",
  "location": "Wooster,Ohio,United States",
  "zip": "44676",
  "run": {
-  "monday": false,
-  "productsChecked": 1,
-  "searchesUsedThisRun": 1,
-  "monthUsageAfter": 161,
+  "monday": true,
+  "productsChecked": 33,
+  "searchesUsedThisRun": 33,
+  "monthUsageAfter": 29,
   "monthBudget": 230,
   "dailyList": [
    "All-Purpose Flour 25 lb",
@@ -19,7 +19,14 @@
    "Dish Soap 90 oz"
   ],
   "dailyCheckedToday": [
-   "All-Purpose Flour 25 lb"
+   "All-Purpose Flour 25 lb",
+   "Granulated Sugar 25 lb",
+   "Rolled Oats 10 lb",
+   "Chicken Layer Feed 50 lb",
+   "Laundry Detergent 200 loads",
+   "Toilet Paper 30 rolls",
+   "Lamp Oil 1 gal",
+   "Dish Soap 90 oz"
   ]
  },
  "flaggedByOwner": [],
@@ -42,12 +49,12 @@
    "store": "Target",
    "price": 76.99,
    "inStock": null,
-   "link": "https://www.google.com/search?ibp=oshop&q=Ball Regular Mouth Quart Mason Jars 12 count&prds=catalogid:18095675948279523651,productid:3466935468188754442,headlineOfferDocid:16595126700886481926,imageDocid:13067601899544765894,rds:PC_5430136985934988422|PROD_PC_5430136985934988422,gpcid:5980343121053385082,mid:576462862864724092,pvt:hg&hl=en&gl=us&udm=28",
+   "link": "https://www.google.com/search?ibp=oshop&q=Ball Regular Mouth Quart Mason Jars 12 count&prds=catalogid:18095675948279523651,productid:3466935468188754442,headlineOfferDocid:16595126700886481926,imageDocid:13067601899544765894,rds:PC_5430136985934988422|PROD_PC_5430136985934988422,gpcid:13062040605790796486,mid:576462919635635144,pvt:hg&hl=en&gl=us&udm=28",
    "matchedTitle": "Ball Glass Mason Jars 12 Regular Mouth + 12 Wide Mouth",
    "source": "Target",
    "score": 0.75,
    "via": "google_shopping",
-   "checkedAt": "2026-12-07T23:30:27.214Z"
+   "checkedAt": "2026-12-21T19:38:33.036Z"
   },
   "Paper Towels 12 rolls|Target": {
    "item": "Paper Towels 12 rolls",
@@ -65,15 +72,14 @@
   "Claw Hammer 16 oz|Walmart": {
    "item": "Claw Hammer 16 oz",
    "store": "Walmart",
-   "price": 10.7,
+   "price": 45.68,
    "inStock": null,
-   "link": "https://www.google.com/search?ibp=oshop&q=Claw Hammer 16 oz&prds=catalogid:6835373308537316105,productid:11067713146299110489,headlineOfferDocid:11528527466951718593,imageDocid:11618902933710323518,gpcid:2512425637734972493,mid:576462317054661659,pvt:hg&hl=en&gl=us&udm=28",
-   "matchedTitle": "Wilmar 16 oz Wood Handle Claw Hammer 1464",
+   "link": "https://www.google.com/search?ibp=oshop&q=Stanley 16 oz Curved Claw Hammer&prds=catalogid:481014000657935014,productid:6140492389164185404,headlineOfferDocid:2420901601421464375,imageDocid:2570526389955457456,gpcid:11549646314601377428,mid:576462918079428554,pvt:hg&hl=en&gl=us&udm=28",
+   "matchedTitle": "Stanley FatMax 16 oz Claw Graphite Hammer",
    "source": "Walmart",
    "score": 1,
    "via": "google_shopping",
-   "checkedAt": "2026-10-21T19:14:02.758Z",
-   "stale": true
+   "checkedAt": "2026-12-21T19:38:33.036Z"
   },
   "Claw Hammer 16 oz|Target": {
    "item": "Claw Hammer 16 oz",
@@ -98,8 +104,7 @@
    "source": "Walmart",
    "score": 1,
    "via": "google_shopping",
-   "checkedAt": "2026-11-30T23:03:55.787Z",
-   "stale": true
+   "checkedAt": "2026-12-21T19:38:33.036Z"
   },
   "Garden Hoe|Lehman's": {
    "item": "Garden Hoe",
@@ -150,7 +155,7 @@
    "source": "Target",
    "score": 0.75,
    "via": "google_shopping",
-   "checkedAt": "2026-12-07T23:30:27.214Z"
+   "checkedAt": "2026-12-21T19:38:33.036Z"
   },
   "Cast Iron Skillet 12 in|Walmart": {
    "item": "Cast Iron Skillet 12 in",
@@ -162,7 +167,8 @@
    "source": "Walmart",
    "score": 1,
    "via": "google_shopping",
-   "checkedAt": "2026-12-07T23:30:27.214Z"
+   "checkedAt": "2026-12-07T23:30:27.214Z",
+   "stale": true
   },
   "Children's Rubber Boots|Walmart": {
    "item": "Children's Rubber Boots",
@@ -174,7 +180,8 @@
    "source": "Walmart",
    "score": 0.75,
    "via": "google_shopping",
-   "checkedAt": "2026-12-07T23:30:27.214Z"
+   "checkedAt": "2026-12-07T23:30:27.214Z",
+   "stale": true
   },
   "Children's Rubber Boots|Target": {
    "item": "Children's Rubber Boots",
@@ -186,7 +193,8 @@
    "source": "Target",
    "score": 0.75,
    "via": "google_shopping",
-   "checkedAt": "2026-12-07T23:30:27.214Z"
+   "checkedAt": "2026-12-07T23:30:27.214Z",
+   "stale": true
   },
   "Adhesive Bandages 100-count|Walmart": {
    "item": "Adhesive Bandages 100-count",
@@ -211,7 +219,7 @@
    "source": "Walmart",
    "score": 0.67,
    "via": "google_shopping",
-   "checkedAt": "2026-12-07T23:30:27.214Z"
+   "checkedAt": "2026-12-21T19:38:33.036Z"
   },
   "Garden Hoe|Target": {
    "item": "Garden Hoe",
@@ -242,15 +250,14 @@
   "Wheelbarrow 6 cu ft|Walmart": {
    "item": "Wheelbarrow 6 cu ft",
    "store": "Walmart",
-   "price": 266.35,
+   "price": 257.94,
    "inStock": null,
-   "link": "https://www.google.com/search?ibp=oshop&q=True Temper 6 cu ft Steel Wheelbarrow&prds=catalogid:8549605605860201156,productid:8014975439832220458,headlineOfferDocid:12068189355582005565,imageDocid:18435086821541729832,rds:PC_6621820415072662273|PROD_PC_6621820415072662273,gpcid:6621820415072662273,mid:576462499398299792,pvt:hg&hl=en&gl=us&udm=28",
+   "link": "https://www.google.com/search?ibp=oshop&q=True Temper 6 cu ft Steel Wheelbarrow&prds=catalogid:8549605605860201156,productid:8014975439832220458,headlineOfferDocid:12068189355582005565,imageDocid:18435086821541729832,rds:PC_7574671519103330663|PROD_PC_7574671519103330663,gpcid:7574671519103330663,mid:576462917674457102,pvt:hg&hl=en&gl=us&udm=28",
    "matchedTitle": "True Temper Steel Wheelbarrow 6 cu ft r6ff25",
    "source": "Walmart",
    "score": 1,
    "via": "google_shopping",
-   "checkedAt": "2026-11-23T21:52:05.861Z",
-   "stale": true
+   "checkedAt": "2026-12-21T19:38:33.036Z"
   },
   "Composition Notebooks 6-pack|Amazon": {
    "item": "Composition Notebooks 6-pack",
@@ -262,7 +269,8 @@
    "source": "Amazon",
    "score": 1,
    "via": "google_shopping",
-   "checkedAt": "2026-12-07T23:30:27.214Z"
+   "checkedAt": "2026-12-07T23:30:27.214Z",
+   "stale": true
   }
  }
 }
