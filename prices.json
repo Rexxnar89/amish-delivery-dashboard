@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-27T16:45:46.685Z",
+ "generatedAt": "2026-12-28T20:32:53.476Z",
  "location": "Wooster,Ohio,United States",
  "zip": "44676",
  "run": {
-  "monday": false,
-  "productsChecked": 8,
-  "searchesUsedThisRun": 8,
-  "monthUsageAfter": 80,
+  "monday": true,
+  "productsChecked": 33,
+  "searchesUsedThisRun": 33,
+  "monthUsageAfter": 113,
   "monthBudget": 230,
   "dailyList": [
    "All-Purpose Flour 25 lb",
@@ -47,14 +47,14 @@
   "Canning Jars Quart 12-pack|Target": {
    "item": "Canning Jars Quart 12-pack",
    "store": "Target",
-   "price": 76.99,
+   "price": 93.99,
    "inStock": null,
-   "link": "https://www.google.com/search?ibp=oshop&q=Ball Regular Mouth Quart Mason Jars 12 count&prds=catalogid:18095675948279523651,productid:3466935468188754442,headlineOfferDocid:16595126700886481926,imageDocid:13067601899544765894,rds:PC_5430136985934988422|PROD_PC_5430136985934988422,gpcid:13062040605790796486,mid:576462919635635144,pvt:hg&hl=en&gl=us&udm=28",
-   "matchedTitle": "Ball Glass Mason Jars 12 Regular Mouth + 12 Wide Mouth",
+   "link": "https://www.google.com/search?ibp=oshop&q=Ball Regular Mouth Quart Mason Jars 12 count&prds=catalogid:10763553286499400503,productid:7835883783609604768,headlineOfferDocid:9116703510336513380,imageDocid:13937256593062478274,rds:PC_162292049665049536|PROD_PC_162292049665049536,gpcid:162292049665049536,mid:576462835055480862,pvt:hg&hl=en&gl=us&udm=28",
+   "matchedTitle": "Ball Glass Mason Jars, 12 Pint Size Wide Mouth Jars + 12 Regular Mouth Jars + 12 Regular and Wide Mouth Lids/Bands Variety Pack",
    "source": "Target",
    "score": 0.75,
    "via": "google_shopping",
-   "checkedAt": "2026-12-21T19:38:33.036Z"
+   "checkedAt": "2026-12-28T20:32:53.476Z"
   },
   "Paper Towels 12 rolls|Target": {
    "item": "Paper Towels 12 rolls",
@@ -79,7 +79,8 @@
    "source": "Walmart",
    "score": 1,
    "via": "google_shopping",
-   "checkedAt": "2026-12-21T19:38:33.036Z"
+   "checkedAt": "2026-12-21T19:38:33.036Z",
+   "stale": true
   },
   "Claw Hammer 16 oz|Target": {
    "item": "Claw Hammer 16 oz",
@@ -104,7 +105,8 @@
    "source": "Walmart",
    "score": 1,
    "via": "google_shopping",
-   "checkedAt": "2026-12-21T19:38:33.036Z"
+   "checkedAt": "2026-12-21T19:38:33.036Z",
+   "stale": true
   },
   "Garden Hoe|Lehman's": {
    "item": "Garden Hoe",
@@ -155,7 +157,7 @@
    "source": "Target",
    "score": 0.75,
    "via": "google_shopping",
-   "checkedAt": "2026-12-21T19:38:33.036Z"
+   "checkedAt": "2026-12-28T20:32:53.476Z"
   },
   "Cast Iron Skillet 12 in|Walmart": {
    "item": "Cast Iron Skillet 12 in",
@@ -186,15 +188,14 @@
   "Children's Rubber Boots|Target": {
    "item": "Children's Rubber Boots",
    "store": "Target",
-   "price": 25,
+   "price": 29.99,
    "inStock": null,
-   "link": "https://www.google.com/search?ibp=oshop&q=kids rubber rain boots&prds=catalogid:2225036257561591988,productid:8709104935526377536,headlineOfferDocid:18191854360462407065,imageDocid:1393766054438835926,rds:PC_11647658025737713584|PROD_PC_11647658025737713584,gpcid:11647658025737713584,mid:576462892677316491,pvt:a&hl=en&gl=us&udm=28",
-   "matchedTitle": "Kids' Cat & Jack Andy Rain Boots",
+   "link": "https://www.google.com/search?ibp=oshop&q=kids rubber rain boots&prds=catalogid:1265015884933642360,productid:15337868317471174607,headlineOfferDocid:13048987463856424138,imageDocid:453175698192905236,gpcid:1717604116476609139,mid:576462913753848906,pvt:a&hl=en&gl=us&udm=28",
+   "matchedTitle": "Crayola Kids Solid Rain Boots Waterproof Pull On Rubber Boots with Elastic Side Panels",
    "source": "Target",
-   "score": 0.75,
+   "score": 1,
    "via": "google_shopping",
-   "checkedAt": "2026-12-07T23:30:27.214Z",
-   "stale": true
+   "checkedAt": "2026-12-28T20:32:53.476Z"
   },
   "Adhesive Bandages 100-count|Walmart": {
    "item": "Adhesive Bandages 100-count",
@@ -219,7 +220,7 @@
    "source": "Walmart",
    "score": 0.67,
    "via": "google_shopping",
-   "checkedAt": "2026-12-21T19:38:33.036Z"
+   "checkedAt": "2026-12-28T20:32:53.476Z"
   },
   "Garden Hoe|Target": {
    "item": "Garden Hoe",
@@ -250,14 +251,14 @@
   "Wheelbarrow 6 cu ft|Walmart": {
    "item": "Wheelbarrow 6 cu ft",
    "store": "Walmart",
-   "price": 257.94,
+   "price": 250,
    "inStock": null,
    "link": "https://www.google.com/search?ibp=oshop&q=True Temper 6 cu ft Steel Wheelbarrow&prds=catalogid:8549605605860201156,productid:8014975439832220458,headlineOfferDocid:12068189355582005565,imageDocid:18435086821541729832,rds:PC_7574671519103330663|PROD_PC_7574671519103330663,gpcid:7574671519103330663,mid:576462917674457102,pvt:hg&hl=en&gl=us&udm=28",
    "matchedTitle": "True Temper Steel Wheelbarrow 6 cu ft r6ff25",
    "source": "Walmart",
    "score": 1,
    "via": "google_shopping",
-   "checkedAt": "2026-12-21T19:38:33.036Z"
+   "checkedAt": "2026-12-28T20:32:53.476Z"
   },
   "Composition Notebooks 6-pack|Amazon": {
    "item": "Composition Notebooks 6-pack",
