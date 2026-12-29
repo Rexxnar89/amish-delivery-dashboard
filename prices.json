@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-28T20:32:53.476Z",
+ "generatedAt": "2026-12-29T17:39:43.799Z",
  "location": "Wooster,Ohio,United States",
  "zip": "44676",
  "run": {
-  "monday": true,
-  "productsChecked": 33,
-  "searchesUsedThisRun": 33,
-  "monthUsageAfter": 113,
+  "monday": false,
+  "productsChecked": 8,
+  "searchesUsedThisRun": 8,
+  "monthUsageAfter": 120,
   "monthBudget": 230,
   "dailyList": [
    "All-Purpose Flour 25 lb",
